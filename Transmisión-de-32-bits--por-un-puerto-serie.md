@@ -9,6 +9,6 @@ El patillaje general del módulo es el siguiente:
 
 Podemos ver con un poco más de detalle las partes de que se compone el módulo:
 
-![Detalles Send32.ice] (./fotos/02_ModuloSend32.png)
+![Detalles Send32.ice](./fotos/02_ModuloSend32.png)
 
 
