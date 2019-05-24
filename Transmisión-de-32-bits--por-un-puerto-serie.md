@@ -4,4 +4,4 @@ Como primer parte del proyecto vamos a mostrar un módulo que hemos llamado "Sen
 
 El patillaje general del módulo es el siguiente:
 
-![Send32.ice](../fotos/02_Send32.png)
+![Send32.ice](./fotos/02_Send32.png)
