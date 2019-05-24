@@ -21,7 +21,7 @@ Se crea un módulo que producirá un cambio de estado ( de 0 a 1, de 1 a 0 ... )
 
 Se aprovecha señal "done" del puerto serie para incrementar el contador (multiplexar al siguiente dato a enviar ) y cambiar de estado en el módulo detector de cambio de estado para que transmita el siguiente dato si queda algún dato por enviar.
 
-### Ejemplo1
+## Ejemplo1
 
 Mostramos un primer ejemplo donde se introduce una palabra de 32 bits para transmitir la palabra "HOLA".
 
@@ -66,5 +66,21 @@ Podemos ver un ejemplo en el siguiente video.
 
 donde podemos ver en función de la pestaña seleccionada, el dato en distintos formatos ( Ascii,binario,decimal y mixto).
 
+
+## Ejemplo 2.
+
+Mostramos ahora un segundo ejemplo donde se introduce un número decimal ( debe ser menor que  2^32 - 1 ) que será enviado por el puerto serie ( 32 bits ) cada 2 sg.
+Este número podría ser por ejemplo la cuenta de un contador de 32 bits, un valor analógico, el ancho de un pulso medido ...
+
+![Ejemplo2](./fotos/06_EjemNumero.png)
+
+Tras cargar el ejemplo en la FPGA y abrir el "Scriptcomunicator" conectando en el COM adecuado, podemos ver como recibimos los datos cada 2 sg y seleccionando las distintas pestañas de la consola, los podemos ver en distintos formatos.
+
+![Recepción de un número de 32 bits](./videos/07_Ejem02.gif)
+
+
+### Resumiendo:
+
+Hemos visto como utilizar un **módulo verilog (Send32.ice)** realizado para **Icestudio** que nos ayudará en la captura de datos de 32 bits de longitud y su envio en paquetes de 8 a través de un puerto serie.
 
 
