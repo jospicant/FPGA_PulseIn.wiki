@@ -62,7 +62,7 @@ Una vez cargado el ejemplo podemos abrir el "Scriptcomunicator" conectar al COMx
 
 Podemos ver un ejemplo en el siguiente video.
 
-[video Ejem1](./videos/06_Video01.mp4)
+![video Ejem1](./videos/06_Video01.gif)
 
 donde podemos ver en función de la pestaña seleccionada, el dato en distintos formatos ( Ascii,binario,decimal y mixto).
 
