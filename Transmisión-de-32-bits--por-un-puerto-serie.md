@@ -20,3 +20,46 @@ Cada vez que se recibe un "tic" por "TicStart" el biestable RS cambia a "1" habi
 Se crea un módulo que producirá un cambio de estado ( de 0 a 1, de 1 a 0 ... ) cada vez que el contador se incremente con la excepción de cuando cambie de 3 a 0 (desbordamiento) ya que no habrán más datos a enviar (multiplexar), el cambio de estado será aprovechado por un bloque detector de cambio de estado para producir un "tic" al módulo transmisor serie cada vez que hay un cambio, provocando así el envio de cada uno de los datos por el puerto serie.
 
 Se aprovecha señal "done" del puerto serie para incrementar el contador (multiplexar al siguiente dato a enviar ) y cambiar de estado en el módulo detector de cambio de estado para que transmita el siguiente dato si queda algún dato por enviar.
+
+### Ejemplo1
+
+Mostramos un primer ejemplo donde se introduce una palabra de 32 bits para transmitir la palabra "HOLA".
+
+![Ejemplo1](./fotos/03_EjemHOLA.png)
+
+
+### Paso1. Conectar FPGA (Icestick u otra similar)
+
+![Icestick](./fotos/00_Icestick.png)
+
+Al conectar la FPGA por el puerto USB se crean dos conexiones serie:
+
+1. Lattice FTUSB Interface Cable (Interface 0), por dicha conexión se realiza la carga del "bitstream" a la FPGA.
+2. Lattice FTUSB Interface Cable (Interface 1) que se convierte en un puerto **COMxx** por el cual se establece una conexión que aprovecharemos para conectar con un programa terminal o un programa propio para la recepción de los 32 bits.
+
+Podemos ver la imagen de los puertos en uso:
+
+![Puertos](./fotos/01_puertos.png)
+
+### Paso2. Configuramos el "Scriptcomunicator"
+
+Configuramos el COMxx adecuado y  la velocidad.
+
+![Config1](./fotos/04_Conf01.png)
+
+Configuramos las pestañas de la consola que queremos ver, para este ejemplo marcamos "ascii,binario,decimal,mixta y receive" indicamos que los datos que vamos a recibir son del tipo "uint32" y seleccionar como "endianness = big-endian ".
+
+![Config2](./fotos/05_Conf03.png)
+
+### Paso3. Cargamos el "bitstream" del ejemplo 
+
+Una vez cargado el ejemplo podemos abrir el "Scriptcomunicator" conectar al COMxx deseado y ver como cada 2 segundos se envia la palabra HOLA.
+
+Podemos ver un ejemplo en el siguiente video.
+
+[Recepcion del Mensaje](./videos/06_video01.mp4)
+
+donde podemos ver en función de la pestaña seleccionada, el dato en distintos formatos ( Ascii,binario,decimal y mixto).
+
+
+
