@@ -28,6 +28,7 @@ Mostramos un primer ejemplo donde se introduce una palabra de 32 bits para trans
 ![Ejemplo1](./fotos/03_EjemHOLA.png)
 
 
+
 ### Paso1. Conectar FPGA (Icestick u otra similar)
 
 ![Icestick](./fotos/00_Icestick.png)
@@ -41,6 +42,8 @@ Podemos ver la imagen de los puertos en uso:
 
 ![Puertos](./fotos/01_puertos.png)
 
+
+
 ### Paso2. Configuramos el "Scriptcomunicator"
 
 Configuramos el COMxx adecuado y  la velocidad.
@@ -51,13 +54,15 @@ Configuramos las pestañas de la consola que queremos ver, para este ejemplo mar
 
 ![Config2](./fotos/05_Conf03.png)
 
+
+
 ### Paso3. Cargamos el "bitstream" del ejemplo 
 
 Una vez cargado el ejemplo podemos abrir el "Scriptcomunicator" conectar al COMxx deseado y ver como cada 2 segundos se envia la palabra HOLA.
 
 Podemos ver un ejemplo en el siguiente video.
 
-[Recepcion del Mensaje](./videos/06_video01.mp4)
+<a href="./videos/06_Video01.mp4" alt="Scriptcomunicator"/> </a>
 
 donde podemos ver en función de la pestaña seleccionada, el dato en distintos formatos ( Ascii,binario,decimal y mixto).
 
